@@ -10,7 +10,6 @@ pricing, support & shipping policies) designed for comparison/math questions.
 
 ```bash
 pip install -r requirements.txt
-cp .env.example .env   # add your OpenAI API key
 streamlit run app.py
 ```
 
@@ -38,7 +37,6 @@ Drop PDF/CSV/DOCX/TXT files into `documents/` and restart the app.
 agentic-rag-app/
 ├── app.py
 ├── requirements.txt
-├── .env.example
 ├── documents/
 └── README.md
 ```
